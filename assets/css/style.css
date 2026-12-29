@@ -6,7 +6,8 @@ body {
   background: #0f172b;
   color: white;
   margin: 0;
-  font: 16px system-ui;
+  font-size: 16px;
+  font-family: system-ui, sans-serif;
 }
 
 /* Header and footer */
@@ -73,7 +74,9 @@ nav a {
   text-decoration: underline #38bdf8 3px;
   text-underline-offset: 10px;
 }
-
+.brand:hover {
+  color: white;
+}
 a:hover,
 span,
 small {
