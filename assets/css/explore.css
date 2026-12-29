@@ -1,0 +1,30 @@
+.art-tone-blue,
+.art-tone-purple,
+.art-tone-teal {
+  height: 175px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, var(--tone), #101b32);
+}
+
+.art-tone-blue img,
+.art-tone-purple img,
+.art-tone-teal img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+.art-tone-blue {
+  --tone: #17567d;
+}
+
+.art-tone-purple {
+  --tone: #57427c;
+}
+
+.art-tone-teal {
+  --tone: #19625e;
+}
